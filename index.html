@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Card Profil</title>
+    <style>
+        /* Reset margin dan padding bawaan browser */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f5f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .kartu {
+            background-color: white;
+            border-radius: 12px;
+            padding: 32px;
+            width: 320px;
+            text-align: center;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+        }
+
+        .foto {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: #e2e8f0;
+            margin: 0 auto 16px auto;
+            display: block;
+        }
+
+        .nama {
+            font-size: 24px;
+            font-weight: bold;
+            color: #1e293b;
+            margin-bottom: 6px;
+        }
+
+        .jabatan {
+            font-size: 14px;
+            color: #64748b;
+            margin-bottom: 20px;
+        }
+
+        .tombol {
+            background-color: #16a34a;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 10px 24px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .tombol:hover {
+            background-color: #1d4ed8;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="kartu">
+        <img class="foto" src="https://i.pravatar.cc/80" alt="Foto Profil">
+        <h2 class="nama">Budi Santoso</h2>
+        <p class="jabatan">Frontend Developer · Bandung</p>
+        <p class="jabatan">Kontak</p>
+        <a href="form.html"><button class="tombol" type="button">Lihat Portfolio</button></a>
+    </div>
+</body>
+
+</html>
